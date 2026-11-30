@@ -1,0 +1,744 @@
+[
+ {
+  "solo": [
+   {
+    "speed_ms": 5.0,
+    "30m": 50.2,
+    "30m_ran": 211.0,
+    "60m": 65.7,
+    "60m_ran": 259.0,
+    "100m": 85.9,
+    "100m_ran": 320.0,
+    "bolt_60m": null,
+    "bolt_60m_ran": 1613.0,
+    "60m_rex_tires": null
+   },
+   {
+    "speed_ms": 7.7,
+    "30m": 18.8,
+    "30m_ran": 98.0,
+    "60m": 27.4,
+    "60m_ran": 134.0,
+    "100m": 37.1,
+    "100m_ran": 169.0,
+    "bolt_60m": 70.0,
+    "bolt_60m_ran": 463.0,
+    "60m_rex_tires": 27.4
+   },
+   {
+    "speed_ms": 11.0,
+    "30m": 8.5,
+    "30m_ran": 40.0,
+    "60m": 14.8,
+    "60m_ran": 78.0,
+    "100m": 21.3,
+    "100m_ran": 110.0,
+    "bolt_60m": 30.9,
+    "bolt_60m_ran": 255.0,
+    "60m_rex_tires": 14.8
+   }
+  ]
+ },
+ {
+  "speed_ms": 5.0,
+  "strategy": "straight",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 95.6,
+  "survival_pct_p10_p90": [
+   94.0,
+   97.0
+  ],
+  "you_survival_pct": 97.2,
+  "caught_mean": 4.4,
+  "median_time_to_catch_s": 106.9,
+  "survival_by_top_speed": {
+   "0-5 m/s": 93.1,
+   "5-6 m/s": 94.6,
+   "6-7 m/s": 96.4,
+   "7-99 m/s": 98.4
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.68,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 93.1,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 29.7
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 90.6,
+   "50-100 m": 96.0,
+   "100-150 m": 96.2,
+   "150-999 m": 96.9
+  }
+ },
+ {
+  "speed_ms": 5.0,
+  "strategy": "zigzag",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 95.4,
+  "survival_pct_p10_p90": [
+   94.0,
+   97.0
+  ],
+  "you_survival_pct": 98.2,
+  "caught_mean": 4.6,
+  "median_time_to_catch_s": 104.8,
+  "survival_by_top_speed": {
+   "0-5 m/s": 92.8,
+   "5-6 m/s": 94.5,
+   "6-7 m/s": 96.3,
+   "7-99 m/s": 98.4
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.67,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 91.8,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 30.0
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 90.3,
+   "50-100 m": 95.8,
+   "100-150 m": 96.2,
+   "150-999 m": 96.9
+  }
+ },
+ {
+  "speed_ms": 5.0,
+  "strategy": "door",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 99.5,
+  "survival_pct_p10_p90": [
+   99.0,
+   100.0
+  ],
+  "you_survival_pct": 100.0,
+  "caught_mean": 0.5,
+  "median_time_to_catch_s": 6.5,
+  "survival_by_top_speed": {
+   "0-5 m/s": 99.0,
+   "5-6 m/s": 99.5,
+   "6-7 m/s": 99.6,
+   "7-99 m/s": 99.7
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.61,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 38.8,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 80.6
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 97.1,
+   "50-100 m": 99.7,
+   "100-150 m": 100.0,
+   "150-999 m": 100.0
+  }
+ },
+ {
+  "speed_ms": 5.0,
+  "strategy": "freeze",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 67.5,
+  "survival_pct_p10_p90": [
+   64.0,
+   71.0
+  ],
+  "you_survival_pct": 51.2,
+  "caught_mean": 32.5,
+  "median_time_to_catch_s": 141.7,
+  "survival_by_top_speed": {
+   "0-5 m/s": 69.0,
+   "5-6 m/s": 67.5,
+   "6-7 m/s": 67.1,
+   "7-99 m/s": 67.3
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 6.01,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 85.2,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 26.6
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 38.8,
+   "50-100 m": 55.4,
+   "100-150 m": 76.2,
+   "150-999 m": 86.1
+  }
+ },
+ {
+  "speed_ms": 7.7,
+  "strategy": "straight",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 92.5,
+  "survival_pct_p10_p90": [
+   91.0,
+   94.1
+  ],
+  "you_survival_pct": 92.2,
+  "caught_mean": 7.5,
+  "median_time_to_catch_s": 82.2,
+  "survival_by_top_speed": {
+   "0-5 m/s": 89.5,
+   "5-6 m/s": 91.6,
+   "6-7 m/s": 93.4,
+   "7-99 m/s": 95.7
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.79,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 98.1,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 24.2
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 87.1,
+   "50-100 m": 92.6,
+   "100-150 m": 93.3,
+   "150-999 m": 94.3
+  }
+ },
+ {
+  "speed_ms": 7.7,
+  "strategy": "zigzag",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 92.4,
+  "survival_pct_p10_p90": [
+   90.0,
+   94.0
+  ],
+  "you_survival_pct": 94.2,
+  "caught_mean": 7.6,
+  "median_time_to_catch_s": 87.8,
+  "survival_by_top_speed": {
+   "0-5 m/s": 88.3,
+   "5-6 m/s": 91.2,
+   "6-7 m/s": 93.8,
+   "7-99 m/s": 95.9
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.72,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 92.8,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 27.8
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 85.0,
+   "50-100 m": 92.3,
+   "100-150 m": 93.3,
+   "150-999 m": 95.2
+  }
+ },
+ {
+  "speed_ms": 7.7,
+  "strategy": "door",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 99.1,
+  "survival_pct_p10_p90": [
+   98.0,
+   100.0
+  ],
+  "you_survival_pct": 100.0,
+  "caught_mean": 0.9,
+  "median_time_to_catch_s": 6.1,
+  "survival_by_top_speed": {
+   "0-5 m/s": 98.6,
+   "5-6 m/s": 99.0,
+   "6-7 m/s": 99.3,
+   "7-99 m/s": 99.5
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.69,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 38.2,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 80.2
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 95.0,
+   "50-100 m": 99.4,
+   "100-150 m": 100.0,
+   "150-999 m": 100.0
+  }
+ },
+ {
+  "speed_ms": 7.7,
+  "strategy": "freeze",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 61.1,
+  "survival_pct_p10_p90": [
+   58.0,
+   64.0
+  ],
+  "you_survival_pct": 41.2,
+  "caught_mean": 38.9,
+  "median_time_to_catch_s": 144.0,
+  "survival_by_top_speed": {
+   "0-5 m/s": 62.9,
+   "5-6 m/s": 60.5,
+   "6-7 m/s": 60.8,
+   "7-99 m/s": 61.4
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 6.01,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 87.8,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 24.5
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 32.3,
+   "50-100 m": 47.2,
+   "100-150 m": 68.9,
+   "150-999 m": 82.4
+  }
+ },
+ {
+  "speed_ms": 11.0,
+  "strategy": "straight",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 90.1,
+  "survival_pct_p10_p90": [
+   88.0,
+   92.0
+  ],
+  "you_survival_pct": 90.2,
+  "caught_mean": 9.9,
+  "median_time_to_catch_s": 68.9,
+  "survival_by_top_speed": {
+   "0-5 m/s": 86.9,
+   "5-6 m/s": 89.1,
+   "6-7 m/s": 91.1,
+   "7-99 m/s": 93.6
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.81,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 95.8,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 26.4
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 81.6,
+   "50-100 m": 90.3,
+   "100-150 m": 91.4,
+   "150-999 m": 93.0
+  }
+ },
+ {
+  "speed_ms": 11.0,
+  "strategy": "zigzag",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 89.9,
+  "survival_pct_p10_p90": [
+   87.0,
+   92.0
+  ],
+  "you_survival_pct": 90.8,
+  "caught_mean": 10.1,
+  "median_time_to_catch_s": 68.7,
+  "survival_by_top_speed": {
+   "0-5 m/s": 86.5,
+   "5-6 m/s": 88.6,
+   "6-7 m/s": 91.1,
+   "7-99 m/s": 93.8
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.79,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 93.6,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 27.8
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 80.1,
+   "50-100 m": 90.1,
+   "100-150 m": 91.1,
+   "150-999 m": 93.5
+  }
+ },
+ {
+  "speed_ms": 11.0,
+  "strategy": "door",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 98.8,
+  "survival_pct_p10_p90": [
+   98.0,
+   99.0
+  ],
+  "you_survival_pct": 100.0,
+  "caught_mean": 1.2,
+  "median_time_to_catch_s": 5.2,
+  "survival_by_top_speed": {
+   "0-5 m/s": 98.0,
+   "5-6 m/s": 98.6,
+   "6-7 m/s": 98.9,
+   "7-99 m/s": 99.4
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.71,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 37.7,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 82.0
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 92.7,
+   "50-100 m": 99.3,
+   "100-150 m": 100.0,
+   "150-999 m": 100.0
+  }
+ },
+ {
+  "speed_ms": 11.0,
+  "strategy": "freeze",
+  "turn_deg_s": 30.0,
+  "tires": false,
+  "survival_pct": 55.8,
+  "survival_pct_p10_p90": [
+   53.0,
+   58.0
+  ],
+  "you_survival_pct": 34.5,
+  "caught_mean": 44.2,
+  "median_time_to_catch_s": 144.9,
+  "survival_by_top_speed": {
+   "0-5 m/s": 57.0,
+   "5-6 m/s": 55.2,
+   "6-7 m/s": 55.9,
+   "7-99 m/s": 55.8
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 6.0,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 89.4,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 23.4
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 26.7,
+   "50-100 m": 40.4,
+   "100-150 m": 63.3,
+   "150-999 m": 79.2
+  }
+ },
+ {
+  "speed_ms": 5.0,
+  "strategy": "straight",
+  "turn_deg_s": 60.0,
+  "tires": false,
+  "survival_pct": 95.6,
+  "survival_pct_p10_p90": [
+   94.0,
+   97.0
+  ],
+  "you_survival_pct": 97.8,
+  "caught_mean": 4.4,
+  "median_time_to_catch_s": 105.6,
+  "survival_by_top_speed": {
+   "0-5 m/s": 92.7,
+   "5-6 m/s": 94.7,
+   "6-7 m/s": 96.5,
+   "7-99 m/s": 98.5
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.67,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 92.0,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 30.1
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 90.6,
+   "50-100 m": 96.1,
+   "100-150 m": 96.0,
+   "150-999 m": 97.2
+  },
+  "sensitivity": "turn60"
+ },
+ {
+  "speed_ms": 5.0,
+  "strategy": "zigzag",
+  "turn_deg_s": 60.0,
+  "tires": false,
+  "survival_pct": 95.5,
+  "survival_pct_p10_p90": [
+   94.0,
+   97.0
+  ],
+  "you_survival_pct": 97.5,
+  "caught_mean": 4.5,
+  "median_time_to_catch_s": 104.2,
+  "survival_by_top_speed": {
+   "0-5 m/s": 92.7,
+   "5-6 m/s": 94.5,
+   "6-7 m/s": 96.4,
+   "7-99 m/s": 98.4
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.67,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 91.8,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 29.8
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 90.4,
+   "50-100 m": 95.9,
+   "100-150 m": 96.0,
+   "150-999 m": 97.0
+  },
+  "sensitivity": "turn60"
+ },
+ {
+  "speed_ms": 7.7,
+  "strategy": "straight",
+  "turn_deg_s": 60.0,
+  "tires": false,
+  "survival_pct": 92.5,
+  "survival_pct_p10_p90": [
+   90.0,
+   95.0
+  ],
+  "you_survival_pct": 94.8,
+  "caught_mean": 7.5,
+  "median_time_to_catch_s": 80.8,
+  "survival_by_top_speed": {
+   "0-5 m/s": 89.2,
+   "5-6 m/s": 91.6,
+   "6-7 m/s": 93.5,
+   "7-99 m/s": 96.0
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.76,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 96.2,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 25.6
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 86.5,
+   "50-100 m": 92.6,
+   "100-150 m": 93.7,
+   "150-999 m": 94.4
+  },
+  "sensitivity": "turn60"
+ },
+ {
+  "speed_ms": 7.7,
+  "strategy": "zigzag",
+  "turn_deg_s": 60.0,
+  "tires": false,
+  "survival_pct": 92.3,
+  "survival_pct_p10_p90": [
+   90.0,
+   94.0
+  ],
+  "you_survival_pct": 95.5,
+  "caught_mean": 7.7,
+  "median_time_to_catch_s": 78.9,
+  "survival_by_top_speed": {
+   "0-5 m/s": 88.6,
+   "5-6 m/s": 91.3,
+   "6-7 m/s": 93.5,
+   "7-99 m/s": 95.4
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.76,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 94.9,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 26.7
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 85.4,
+   "50-100 m": 92.3,
+   "100-150 m": 93.5,
+   "150-999 m": 94.6
+  },
+  "sensitivity": "turn60"
+ },
+ {
+  "speed_ms": 11.0,
+  "strategy": "straight",
+  "turn_deg_s": 60.0,
+  "tires": false,
+  "survival_pct": 90.1,
+  "survival_pct_p10_p90": [
+   87.0,
+   92.0
+  ],
+  "you_survival_pct": 93.2,
+  "caught_mean": 9.9,
+  "median_time_to_catch_s": 67.9,
+  "survival_by_top_speed": {
+   "0-5 m/s": 86.1,
+   "5-6 m/s": 88.9,
+   "6-7 m/s": 91.6,
+   "7-99 m/s": 93.7
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.79,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 95.6,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 26.7
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 81.3,
+   "50-100 m": 90.5,
+   "100-150 m": 91.4,
+   "150-999 m": 92.9
+  },
+  "sensitivity": "turn60"
+ },
+ {
+  "speed_ms": 11.0,
+  "strategy": "zigzag",
+  "turn_deg_s": 60.0,
+  "tires": false,
+  "survival_pct": 89.9,
+  "survival_pct_p10_p90": [
+   88.0,
+   92.0
+  ],
+  "you_survival_pct": 92.0,
+  "caught_mean": 10.1,
+  "median_time_to_catch_s": 67.7,
+  "survival_by_top_speed": {
+   "0-5 m/s": 86.3,
+   "5-6 m/s": 88.6,
+   "6-7 m/s": 91.3,
+   "7-99 m/s": 93.7
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.79,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 93.1,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 27.9
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 80.1,
+   "50-100 m": 89.9,
+   "100-150 m": 91.5,
+   "150-999 m": 93.3
+  },
+  "sensitivity": "turn60"
+ },
+ {
+  "speed_ms": 5.0,
+  "strategy": "straight",
+  "turn_deg_s": 30.0,
+  "tires": true,
+  "survival_pct": 98.2,
+  "survival_pct_p10_p90": [
+   97.0,
+   99.0
+  ],
+  "you_survival_pct": 100.0,
+  "caught_mean": 1.8,
+  "median_time_to_catch_s": 113.8,
+  "survival_by_top_speed": {
+   "0-5 m/s": 95.8,
+   "5-6 m/s": 97.3,
+   "6-7 m/s": 99.2,
+   "7-99 m/s": 100.0
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.33,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 67.4,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 53.3
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 93.1,
+   "50-100 m": 98.6,
+   "100-150 m": 99.1,
+   "150-999 m": 99.3
+  },
+  "sensitivity": "tires"
+ },
+ {
+  "speed_ms": 7.7,
+  "strategy": "straight",
+  "turn_deg_s": 30.0,
+  "tires": true,
+  "survival_pct": 93.0,
+  "survival_pct_p10_p90": [
+   91.0,
+   95.0
+  ],
+  "you_survival_pct": 92.5,
+  "caught_mean": 7.0,
+  "median_time_to_catch_s": 76.4,
+  "survival_by_top_speed": {
+   "0-5 m/s": 90.0,
+   "5-6 m/s": 92.1,
+   "6-7 m/s": 93.9,
+   "7-99 m/s": 96.3
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.77,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 95.8,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 25.7
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 87.3,
+   "50-100 m": 93.0,
+   "100-150 m": 94.0,
+   "150-999 m": 95.0
+  },
+  "sensitivity": "tires"
+ },
+ {
+  "speed_ms": 11.0,
+  "strategy": "straight",
+  "turn_deg_s": 30.0,
+  "tires": true,
+  "survival_pct": 90.2,
+  "survival_pct_p10_p90": [
+   88.0,
+   92.0
+  ],
+  "you_survival_pct": 90.2,
+  "caught_mean": 9.8,
+  "median_time_to_catch_s": 68.6,
+  "survival_by_top_speed": {
+   "0-5 m/s": 86.9,
+   "5-6 m/s": 89.1,
+   "6-7 m/s": 91.1,
+   "7-99 m/s": 93.6
+  },
+  "tagged_profile": {
+   "mean_top_speed_tagged": 5.81,
+   "mean_top_speed_all": 6.0,
+   "mean_start_dist_tagged": 95.7,
+   "mean_start_dist_all": 111.7,
+   "pct_tagged_started_within_50m": 26.4
+  },
+  "survival_by_start_distance": {
+   "0-50 m": 81.6,
+   "50-100 m": 90.4,
+   "100-150 m": 91.4,
+   "150-999 m": 93.0
+  },
+  "sensitivity": "tires"
+ }
+]
